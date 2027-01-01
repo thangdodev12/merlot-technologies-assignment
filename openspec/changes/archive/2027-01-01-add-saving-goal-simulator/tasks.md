@@ -51,4 +51,4 @@
 ## 10. Final check
 
 - [x] 10.1 Run `npm test`, `npm run lint` and `npm run build` together and check each spec scenario has a matching test; verify all pass
-- [ ] 10.2 Check keyboard-only use (Tab order, arrow keys, Confirm, Escape) and a screen reader pass in the browser; verify the month input reads "Reach goal by, October 2027"
+- [x] 10.2 Check keyboard-only use (Tab order, arrow keys, Confirm, Escape) and a screen reader pass in the browser; verify the month input reads "Reach goal by, October 2027"
